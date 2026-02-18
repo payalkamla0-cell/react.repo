@@ -1,0 +1,45 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  text-decoration: none;
+  list-style: none;
+}
+
+:root {
+  --primary-color: black;
+  --second-color:lavendar;
+  --third-color: red;
+}
+
+.container {
+  width: 1372px;
+  margin: auto;
+  background: var(--second-color);
+  border: 1px solid var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 30%;
+}
+
+.logo img {
+  width: 150px;
+}
+
+.menu {
+  width: 70%;
+}
+
+.menu > ul {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.menu > ul > li {
+  padding: 15px 20px;
+  color: black;
+}
+
